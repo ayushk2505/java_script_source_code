@@ -27,3 +27,4 @@ const sum = function(a, b) {
 }
 
 const sumArrow = (a, b) => {return a + b} // function is a block of code that can be called and it is a non-primitive data type
+ 
