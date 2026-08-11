@@ -20,6 +20,16 @@ const messyString = "   Hello World!   ";
 const cleanString = messyString.trim();
 console.log(cleanString);  // Output: "Hello World!"
 
+const url = "https://www.example.com";
+console.log(url.replace("https://", "http://"));  // Output: "http://www.example.com"
+
+console.log(url.replaceAll("example", "test"));  // Output: "https://www.test.com"
+
+console.log(url.includes("example"));  // Output: true
+
+console.log(url.startsWith("https"));  // Output: true
+
+consol.log(url.split("/"));  // Output: ["https:", "", "www.example.com"]
 
 // ============================================================
 //                  JAVASCRIPT STRINGS
